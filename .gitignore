@@ -1,0 +1,28 @@
+# ── Datos personales / GDPR ───────────────────────────────────────────────────
+bases originales/
+output/
+ENTREGABLE/
+exclusion por reunion pactada/
+exclusion en campana/
+*.csv
+*.xlsx
+*.xls
+
+# ── Claude ────────────────────────────────────────────────────────────────────
+CLAUDE.md
+.claude/
+
+# ── Scripts de corrección puntual (no forman parte del pipeline) ──────────────
+corregir_contactos_en_campana.py
+
+# ── Sistema / Python ──────────────────────────────────────────────────────────
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
